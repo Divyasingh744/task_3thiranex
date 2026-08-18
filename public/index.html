@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - E-Commerce</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">ShopEase</a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#products">Products</a>
+      <a href="cart.html">Cart <span id="cartCount">0</span></a>
+      <a href="orders.html">My Orders</a>
+      <a href="admin.html" id="adminLink" class="hidden">Admin</a>
+    </nav>
+
+    <div id="authArea"></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">ONLINE SHOPPING MADE EASY</p>
+        <h1>Everything you need, all in one place.</h1>
+        <p>Discover quality products at affordable prices with a simple and secure shopping experience.</p>
+        <a class="btn" href="#products">Shop Now</a>
+      </div>
+    </section>
+
+    <section class="container" id="products">
+      <div class="section-head">
+        <div>
+          <h2>Our Products</h2>
+          <p>Find products for your everyday needs.</p>
+        </div>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="Search products..." />
+          <select id="categoryFilter">
+            <option>All</option>
+            <option>Electronics</option>
+            <option>Fashion</option>
+            <option>Accessories</option>
+            <option>Home</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="message"></div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 ShopEase. Built for E-Commerce Web Application Task.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
